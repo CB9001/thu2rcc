@@ -22,7 +22,7 @@ To crack these cheat code hashes, the project has evolved through three iteratio
 
 Using this utility, I've managed to discover a number of previously undocumented cheat codes across multiple games in the series (Tony Hawk's Pro Skater 3, Tony Hawk's Pro Skater 4, Tony Hawk's Underground, Tony Hawk's Underground 2, and Tony Hawk's American Wasteland). Any cheats marked with 🟢 were previously undocumented (as far as I can tell).
 
-A very special thanks to **[naomshi](https://github.com/naomshi)**, **[moddedBear](https://github.com/moddedBear)**, **[LudiCruz-Liam](https://github.com/LudiCruz-Liam)**, and **[violetvandal](https://github.com/violetvandal)** for finding additional codes and hashes which have been added to these lists 😊
+A very special thanks to **[naomshi](https://github.com/naomshi)**, **[moddedBear](https://github.com/moddedBear)**, **[LudiCruz-Liam](https://github.com/LudiCruz-Liam)**, **[violetvandal](https://github.com/violetvandal)**, and **[NickHartnett](https://github.com/NickHartnett) for finding additional codes and hashes which have been added to these lists 😊
 
 ### Tony Hawk's Pro Skater 3
 
@@ -143,7 +143,7 @@ A very special thanks to **[naomshi](https://github.com/naomshi)**, **[moddedBea
 | cheat_unlock_robotony       | 🟢 hawk_2020  | 🟢 futurebird  |              |
 | cheat_unlock_mindy          |              |               |              |
 | cheat_unlock_liljohn        |              |               | hip2dhop     |
-| cheat_unlock_iggy           | 🟢d0wn-l0w   | 🟢 snakepipe   |              |
+| cheat_unlock_iggy           | 🟢 d0wn-l0w   | 🟢 snakepipe   |              |
 | cheat_unlock_ellis          | sirius-dj    | 🟢 jayman      | 🟢 fact!on    |
 | cheat_unlock_jimbo          | 🟢 art!st!c   |               |              |
 | cheat_unlock_murphy         |              |               |              |
